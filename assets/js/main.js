@@ -7,12 +7,12 @@
 const SITE = {
   email: "shahebrasul@gmail.com",
   links: {
-    medium:   "https://medium.com/@shaheb",
-    linkedin: "https://www.linkedin.com/in/shahebur/",  // EDIT: your LinkedIn URL
-    github:   "https://github.com/shahebrasul",          // EDIT: your GitHub URL
-    fiverr:   "",          // EDIT (optional): your Fiverr profile URL, or leave "" to hide
-    upwork:   "",          // EDIT (optional): your Upwork profile URL, or leave "" to hide
-  },
+  medium:   "https://medium.com/@shaheb",
+  linkedin: "https://www.linkedin.com/in/shahebur/",
+  github:   "https://github.com/shahebrasul",
+  fiverr:   "https://www.fiverr.com/shahebrasul",
+  upwork:   "https://www.upwork.com/freelancers/~018664ccce1271ee92",
+},
   /* Contact form delivery. Pick ONE:
        "formspree" – set endpoint, e.g. "https://formspree.io/f/abcdwxyz"
        "web3forms" – set accessKey
