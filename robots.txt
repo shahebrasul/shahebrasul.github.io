@@ -1,4 +1,3 @@
-# EDIT: replace https://shahebrasul.github.io/ with your real site address.
 User-agent: *
 Allow: /
 
