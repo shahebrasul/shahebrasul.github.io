@@ -152,4 +152,14 @@ After publishing, add the website to [Google Search Console](https://search.goog
 
 ---
 
+## Copyright
+
+© 2026 Shahebur Rasul. All rights reserved.
+
+The source code, design, and written content of this
+website may not be reproduced, redistributed, or
+used commercially without prior written permission.
+
+---
+
 Built with HTML, CSS, and JavaScript.
